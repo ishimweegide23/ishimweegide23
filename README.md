@@ -1,69 +1,99 @@
+# 👋 Hi, I'm Ishimwe Egide
 
-</td>
-</tr>
-</table>
+### Software Engineer | Full-Stack Developer | Technology Enthusiast
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Scalable+Software+Solutions;Full-Stack+Development;Turning+Ideas+Into+Reality;Always+Learning%2C+Always+Building" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://ishimweegide-portfolio.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="mailto:ishimwekwibukae@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-6366F1?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/ishimweegide23">
+    <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## 💼 **Professional Expertise Matrix**
+## 🚀 About Me
+
+I'm **Ishimwe Egide**, a Software Engineering enthusiast from Rwanda, passionate about designing and developing modern software solutions that solve real-world problems.
+
+I enjoy working across the software development lifecycle, from understanding business requirements and designing databases to building responsive user interfaces, developing backend services, and delivering complete applications.
+
+My interests include:
+
+- 💻 Full-Stack Web Application Development
+- ⚙️ Backend Engineering and RESTful APIs
+- 🗄️ Database Architecture and Management
+- 🤖 Artificial Intelligence and Data Analytics
+- 📱 Mobile Application Development
+- 🎨 UI/UX Design and System Architecture
+- 🤝 Technical Leadership and Project Management
+
+**My goal:** To build reliable, scalable, secure, and user-centered software that creates meaningful impact.
+
+---
+
+## 💼 Professional Expertise
 
 <table>
 <tr>
-<th width="20%">🎨 Frontend & Mobile</th>
-<th width="20%">⚡ Backend & Enterprise</th>
-<th width="20%">🧬 Data & AI</th>
-<th width="20%">🏗️ Architecture</th>
-<th width="20%">📋 Management</th>
+<th>🎨 Frontend & Mobile</th>
+<th>⚙️ Backend & APIs</th>
+<th>🗄️ Data & AI</th>
+<th>🏗️ Architecture & Management</th>
 </tr>
 <tr>
-<td>
+<td valign="top">
 
-- React.js & TypeScript
-- Mobile App Development
-- Responsive UI/UX Design
-- HTML5 Canvas & Animation
-- Progressive Web Apps
-- Cross-Platform Solutions
-
-</td>
-<td>
-
-- Spring Boot & Java
-- Node.js & Express.js
-- C# & .NET Framework
-- RESTful API Development
-- Microservices Architecture
-- Database Design & Optimization
+- React.js
+- TypeScript
+- JavaScript
+- HTML5 & CSS3
+- React Native
+- Responsive Design
+- UI/UX Design
 
 </td>
-<td>
+<td valign="top">
 
-- Machine Learning Models
-- Data Preprocessing & Analysis
-- Python Scientific Computing
-- Predictive Analytics
-- Business Intelligence
-- Statistical Modeling
+- Java & Spring Boot
+- Node.js
+- Express.js
+- Python
+- C# & .NET
+- RESTful APIs
+- JDBC
 
 </td>
-<td>
+<td valign="top">
 
-- System Design & Architecture
-- UI/UX Design & Prototyping
+- PostgreSQL
+- MySQL
+- SQL Server
+- MongoDB
+- Oracle
+- Python Data Analysis
+- Machine Learning
+- Power BI
+
+</td>
+<td valign="top">
+
+- System Design
 - Database Modeling
-- Business Process Modeling
+- Software Architecture
+- Agile Methodologies
+- SDLC
+- BPMN
 - Technical Documentation
-- Design Patterns
-
-</td>
-<td>
-
-- Agile Project Management
-- SDLC & BPMN Modeling
-- Team Leadership
-- Strategic Planning
 - Quality Assurance
-- Client Relations
 
 </td>
 </tr>
@@ -71,189 +101,135 @@
 
 ---
 
-## 🚀 **Signature Projects**
+## 🌟 Featured Projects
 
-### **🌟 Enterprise & Web Solutions**
+A selection of software projects I have worked on across different domains.
 
-<table>
-<tr>
-<td width="50%">
+### 🏢 Enterprise & Web Applications
 
-#### 🏟️ **Amavubi FanHub** - *Production Ready*
-**Role:** Lead Developer & Project Manager  
-**Tech:** `Java` • `Swing` • `JDBC` • `MySQL`  
-**Status:** ✅ **Live in Production**
+| Project | Description | Technologies |
+|---|---|---|
+| **Amavubi FanHub** | Football fan engagement and community platform. | Java, Swing, JDBC, MySQL |
+| **eDockita Platform** | Full-stack platform currently under development. | React, Node.js, Express, MySQL |
+| **Premier League DBMS** | Football information and database management system. | Java, Spring Boot, React, MySQL |
+| **Kigali Rent House** | Property and rental management platform. | React, Node.js, MongoDB |
+| **RwandaSkillShare** | Platform for sharing skills and connecting people. | React, Node.js, Spring Boot, PostgreSQL |
+| **Ubudehe Management System** | Information and records management system. | Java, MySQL |
 
----
+### 🤖 AI, Data & Intelligent Systems
 
-#### 📄 **eDockita Platform** - *In Development*
-**Role:** Full-Stack Engineer & Technical Lead  
-**Tech:** `React` • `Node.js` • `Express` • `MySQL`  
-**Status:** 🛠️ **Active Development**
+| Project | Description | Technologies |
+|---|---|---|
+| **TalkRwa** | Multi-company AI-powered voice call-center platform. | Python, FastAPI, PostgreSQL, AI |
+| **EmergencyFlow AI** | Emergency response and intelligent data-processing project. | Python, Scikit-learn, Pandas |
+| **Rwanda Transport Analytics** | Transportation data analysis and visualization. | Python, Pandas, Power BI |
 
----
+### 🏥 Healthcare & Mobile Applications
 
-#### ⚽ **Premier League DBMS**
-**Role:** Database Architect & Full-Stack Developer  
-**Tech:** `Spring Boot` • `Java` • `MySQL` • `React`
+| Project | Description | Technologies |
+|---|---|---|
+| **HealthConnect Rwanda** | Healthcare management system for patients, appointments and medical professionals. | .NET, SQL Server |
+| **AfyaLink** | Healthcare-focused software solution. | Web technologies |
+| **KiraCare** | Healthcare mobile application. | Mobile development |
 
-</td>
-<td width="50%">
+### 🛍️ E-commerce & Business Solutions
 
-#### 🏘️ **Kigali Rent House Platform**
-**Role:** Full-Stack Engineer & UI/UX Designer  
-**Tech:** `React` • `Node.js` • `Express` • `MongoDB`
-
----
-
-#### 🤝 **RwandaSkillShare Platform**
-**Role:** Project Manager & Lead Developer  
-**Tech:** `React` • `Node.js` • `Spring Boot` • `PostgreSQL`
-
----
-
-#### 🏘️ **Ubudehe Management System**
-**Role:** Software Engineer & Data Analyst  
-**Tech:** `Java` • `NetBeans` • `MySQL`
-
-</td>
-</tr>
-</table>
-
-### **🤖 AI & Data Science Projects**
-
-| Project | Role | Tech Stack |
-|---------|------|------------|
-| 🚨 **EmergencyFlow AI** | Data Scientist & ML Engineer | `Python` • `Scikit-learn` • `Pandas` |
-| 🚌 **Rwanda Transport Analytics** | Data Analyst & Visualization Specialist | `Python` • `Pandas` • `Power BI` |
-
-### **📱 Mobile & Modern Applications**
-
-| Project | Role | Tech Stack |
-|---------|------|------------|
-| ⚽ **Football Game Simulator** | Frontend Developer & Game Designer | `React` • `TypeScript` • `HTML5 Canvas` |
-| 🏥 **Healthcare Platform Suite** | Full-Stack Developer & System Architect | `Node.js` • `React` • `MongoDB` • `PostgreSQL` |
+| Project | Description | Technologies |
+|---|---|---|
+| **La Maison du Temps Kigali** | Luxury watch e-commerce platform for the Rwandan market. | React, Spring Boot, PostgreSQL |
+| **BERWA SHOP** | Online shopping and e-commerce platform. | Web technologies |
+| **POS Restaurant System** | Restaurant sales and point-of-sale management. | Software development technologies |
 
 ---
 
-## 🔧 **Technology Mastery**
+## 🧰 Technology Stack
 
-### **💻 Programming Languages & Frameworks**
+### Programming Languages
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+<p>
+<img src="https://skillicons.dev/icons?i=java,python,cs,js,ts,php,html,css" />
+</p>
 
-### **🗄️ Databases & Analytics**
+### Frameworks & Libraries
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black)
+<p>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,spring,dotnet,fastapi" />
+</p>
 
-### **🛠️ Development Tools & Platforms**
+### Databases & Data Analytics
 
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite" />
+<img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+</p>
+
+### Development Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,figma,postman,docker,linux" />
+</p>
 
 ---
 
-## 📊 **GitHub Analytics**
+## 📊 GitHub Analytics
 
-<div align="center">
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=ishimweegide23&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=ishimweegide23&theme=tokyonight&hide_border=true&background=0D1117" />
+</p>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ishimweegide23&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&text_color=C9D1D9&border_radius=10" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ishimweegide23&theme=tokyonight&hide_border=true&background=0D1117&stroke=21262D&ring=58A6FF&fire=FF6B6B&currStreakLabel=58A6FF&border_radius=10" />
+<p align="center">
+  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishimweegide23&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=10" />
+</p>
 
-<br>
-
-<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishimweegide23&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_radius=10&langs_count=12&hide=html,css" />
-
-</div>
-
-<div align="center">
-
-### **📈 Development Metrics**
-**🔥 400+ Commits** • **⚡ Active Contributor** • **🚀 Consistent Growth**
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ishimweegide23&label=Profile%20Views&color=38BDF8&style=flat-square" />
+</p>
 
 ---
 
-## 🎯 **Professional Philosophy**
+## 🎯 My Professional Philosophy
 
-> *"Technology is most powerful when it serves humanity with purpose and precision."*
+> "Technology is most powerful when it solves real problems and creates opportunities for people."
 
-> *"Transforming complex challenges into elegant, scalable solutions that drive meaningful impact."*
+I believe in:
 
-**My Approach:**
-- 🎯 **Strategic Thinking:** Every line of code serves a greater purpose
-- 🚀 **Innovation Focus:** Pushing boundaries while maintaining reliability  
-- 🤝 **Collaborative Leadership:** Building teams that exceed expectations
-- 📈 **Continuous Growth:** Learning, adapting, and evolving with technology
-- 📱 **User-Centric Design:** Creating intuitive experiences across all platforms
-
----
-
-## 🤝 **Professional Services & Collaboration**
-
-| Service Area | Offerings |
-|--------------|-----------|
-| 🚀 **Project Management** | Agile Leadership, Team Coordination, Strategic Planning, Quality Assurance |
-| 💻 **Technical Development** | Full-Stack Solutions, Enterprise Systems, API Development, Database Design |
-| 🎨 **Design & Consulting** | System Architecture, UI/UX Design, Technical Consulting, Code Review |
+- **Innovation:** Exploring new technologies and better ways to solve problems.
+- **Quality:** Writing clean, maintainable, and reliable code.
+- **Collaboration:** Sharing knowledge and building solutions together.
+- **Continuous Learning:** Improving my technical and professional skills every day.
+- **Impact:** Developing technology that makes a meaningful difference.
 
 ---
 
-## 🌐 **Professional Network**
+## 🤝 Let's Connect
 
-<div align="center">
+I'm interested in connecting with developers, collaborating on meaningful projects, and exploring new opportunities in software engineering.
 
-### **Let's Build Something Amazing Together**
+<p align="center">
+  <a href="https://ishimweegide-portfolio.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="mailto:ishimwekwibukae@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/ishimweegide23">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://wa.me/250780035482">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  </a>
+</p>
 
-**📱 WhatsApp:** +250 780 035 482  
-**🌍 Portfolio:** [ishimweegide-portfolio.netlify.app](https://ishimweegide-portfolio.netlify.app/)  
-**📧 Email:** [ishimwekwibukae@gmail.com](mailto:ishimwekwibukae@gmail.com)
-
-### **Open for:**
-**💼 Full-Time Opportunities** • **🤝 Technical Collaborations** • **📱 Mobile App Projects** • **🏢 Enterprise Consulting** • **📚 Mentorship Programs** • **🚀 Startup Partnerships**
-
-</div>
-
----
-
-<div align="center">
-
-### **🌟 Personal Signature**
-
-> *"Code is poetry in motion - where logic meets creativity,*  
-> *innovation transforms possibility into reality,*  
-> *and every project becomes a masterpiece of digital craftsmanship."*
-
-**⚡ Fun Fact:** I code to music 🎧 because great software, like great music, requires rhythm, harmony, and perfect timing!
+<p align="center">
+  📍 Kigali, Rwanda 🇷🇼
+</p>
 
 ---
 
-**🚀 Always learning • Always building • Always innovating • Always delivering excellence**
-
-<!-- 
-  This README was crafted with 💙 by Ishimwe Egîdë
-  Last updated: 2026
--->
-
-</div>
+<p align="center">
+  <b>Always Learning • Always Building • Always Improving</b>
+  <br/>
+  <sub>Designed and maintained by Ishimwe Egide © 2026</sub>
+</p>
